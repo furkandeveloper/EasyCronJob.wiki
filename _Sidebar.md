@@ -2,7 +2,7 @@ Welcome to the EasyCronJob wiki!
 
 Topics:
 - Getting Started
-	- [What is Cron Job](CronJob)
+	- [What is Cron Job?](CronJob)
 
 - Databases
 	- [SQL Server](SQL-Server)
