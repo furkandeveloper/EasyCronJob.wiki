@@ -5,7 +5,6 @@ Topics:
 	- [What is Cron Job?](CronJob)
 
 - Integration
-	- [Nuget](Nuget)
 	- [Cron Services](CronServices)
 	- [Startup Configuration](StartupConfiguration)
 	- [Crontab guru](Crontab)
