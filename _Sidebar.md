@@ -14,5 +14,4 @@ Topics:
 	- [License](License)
 	- [Issue Templates](IssueTemplates)
 	- [Contributing](Contributing)
-	- [Changelog](Changelog)
 	- [Code of Conduct](CodeOfConduct)
