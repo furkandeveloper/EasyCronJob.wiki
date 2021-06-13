@@ -1,4 +1,4 @@
-## Git Flow of Easy Profiler
+## Git Flow of Easy Cron Job
 
 ### What is a GitFlow Workflow Diagram?
 
