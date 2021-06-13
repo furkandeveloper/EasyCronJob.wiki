@@ -6,7 +6,7 @@ Topics:
 
 - Integration
 	- [Cron Services](CronServices)
-	- [Startup Configuration](StartupConfiguration)
+	- [Startup Configuration](Startup Configuration)
 	- [Crontab guru](Crontab)
 
 - Other
