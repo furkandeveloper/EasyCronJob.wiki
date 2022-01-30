@@ -18,4 +18,12 @@ If your answer is yes, you can do this by following the steps below.
     }
   }
 ```
+* Add the following codes to `Startup.cs`.
+```csharp
+public void ConfigureServices(IServiceCollection services)
+{
+    services.InitializeCronServices();
+    services.AutoConfigurer();
+}
+```
 * Sit back and sip your coffee.
