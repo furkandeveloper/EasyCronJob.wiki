@@ -9,12 +9,14 @@ If your answer is yes, you can do this by following the steps below.
 ```json
 "CronJobs": {
     "ConsoleCronJob": {
-      "CronExpression": "* * * * *",
-      "TimeZoneInfo": "Local"
+      "CronExpression": "*/10 * * * * *",
+      "TimeZoneInfo": "Local",
+      "CronFormat": "IncludeSeconds"
     },
     "MyJob": {
       "CronExpression": "*/2 * * * *",
-      "TimeZoneInfo": "Local"
+      "TimeZoneInfo": "Local",
+      "CronFormat": "Standard"
     }
   }
 ```
